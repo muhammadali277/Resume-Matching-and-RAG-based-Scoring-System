@@ -1,0 +1,17 @@
+# Core
+numpy>=1.24.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+transformers>=4.35.0
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Optional but recommended
+scikit-learn>=1.3.0
+pandas>=2.1.0
+
+# For JSON parsing / utilities
+regex>=2025.5.5

@@ -1,0 +1,2 @@
+We are looking for a Python developer with experience in data analysis, machine learning, and SQL. 
+The candidate should be familiar with Pandas, NumPy, and have good problem-solving skills.
